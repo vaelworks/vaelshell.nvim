@@ -1,10 +1,11 @@
 -- VaelShell filetype detection for Neovim.
--- Maps *.vsh / *.vshm, and files whose shebang names vsh
+-- Maps *.vsh / *.vash / *.vshm, and files whose shebang names vsh
 -- (e.g. #!/usr/bin/env vsh), to the `vaelshell` filetype.
 
 vim.filetype.add({
   extension = {
     vsh = "vaelshell",
+    vash = "vaelshell",
     vshm = "vaelshell",
   },
 })

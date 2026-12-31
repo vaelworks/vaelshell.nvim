@@ -1,4 +1,4 @@
-" VaelShell (.vsh, .vshm) syntax highlighting for Neovim / Vim.
+" VaelShell (.vsh, .vash, .vshm) syntax highlighting for Neovim / Vim.
 " Covers all VaelShell keywords, types, attributes, reserved globals,
 " $variables, heredocs, strings/interpolations, comments,
 " numbers/durations, operators, and CLI flags.

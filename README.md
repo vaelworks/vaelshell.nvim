@@ -1,10 +1,10 @@
 # VaelShell (`vsh`) for Neovim
 
-Full editor support for VaelShell (`.vsh`, `.vshm`) in Neovim: filetype detection, syntax highlighting, and LSP via `vsh lsp`.
+Full editor support for VaelShell (`.vsh`, `.vash`, `.vshm`) in Neovim: filetype detection, syntax highlighting, and LSP via `vsh lsp`.
 
 ## Contents
 
-- `ftdetect/vaelshell.lua` — maps `*.vsh`/`*.vshm` and the `#!/usr/bin/env vsh` shebang to the `vaelshell` filetype.
+- `ftdetect/vaelshell.lua` — maps `*.vsh`/`*.vash`/`*.vshm` and the `#!/usr/bin/env vsh` shebang to the `vaelshell` filetype.
 - `syntax/vaelshell.vim` — full Vim syntax file covering all VaelShell keywords, types, attributes, reserved globals, `$vars`, heredocs, strings/interpolations, comments, numbers/durations, operators, and flags.
 - `ftplugin/vaelshell.lua` — sets `commentstring = "// %s"`, 2-space `shiftwidth`/`tabstop`, and starts `vsh lsp` with `vim.lsp.start`.
 
@@ -43,4 +43,4 @@ Or simply copy `ftdetect/`, `syntax/`, and `ftplugin/` into your config:
 cp -r editors/neovim/ftdetect editors/neovim/syntax editors/neovim/ftplugin ~/.config/nvim/
 ```
 
-Restart Neovim and open a `.vsh`/`.vshm` file (or a file with a `#!/usr/bin/env vsh` shebang) to verify highlighting and LSP.
+Restart Neovim and open a `.vsh`/`.vash`/`.vshm` file (or a file with a `#!/usr/bin/env vsh` shebang) to verify highlighting and LSP.
